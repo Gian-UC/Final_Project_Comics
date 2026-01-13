@@ -1,4 +1,4 @@
-#  Comics Character Analysis Project
+ï»¿#  Projeto de AnÃ¡lise de Personagens de Quadrinhos
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
@@ -8,108 +8,107 @@
 
 ##  Sobre o Projeto
 
-Este projeto realiza uma análise exploratória de dados (EDA) sobre personagens de quadrinhos da **DC Comics** e **Marvel Comics**, utilizando dados do Wikia. O objetivo é descobrir padrões, tendências e insights interessantes sobre os universos dos super-heróis mais famosos do mundo.
+Este projeto realiza uma anÃ¡lise exploratÃ³ria de dados (EDA) sobre personagens de quadrinhos da **DC Comics** e **Marvel Comics**, utilizando dados do Wikia. O objetivo Ã© descobrir padrÃµes, tendÃªncias e insights interessantes sobre os universos dos super-herÃ³is mais famosos do mundo.
 
-Através de análise de dados, visualizações e técnicas de Data Science, este projeto explora características como:
-- Distribuição de personagens por editora
-- Análise de gênero e identidade
-- Padrões de alinhamento (heróis vs vilões)
-- Correlações entre diferentes atributos
-- Tendências ao longo do tempo
+AtravÃ©s de anÃ¡lise de dados, visualizaÃ§Ãµes e tÃ©cnicas de Data Science, este projeto explora caracterÃ­sticas como:
+- DistribuiÃ§Ã£o de personagens por editora
+- AnÃ¡lise de gÃªnero e identidade
+- PadrÃµes de alinhamento (herÃ³is vs vilÃµes)
+- CorrelaÃ§Ãµes entre diferentes atributos
+- TendÃªncias ao longo do tempo
 
 ##  Objetivos
 
-- Realizar análise exploratória de dados (EDA) em datasets de personagens de quadrinhos
-- Identificar padrões e tendências nos universos DC e Marvel
-- Aplicar técnicas de limpeza e preparação de dados
-- Criar visualizações informativas e insights relevantes
+- Realizar anÃ¡lise exploratÃ³ria de dados (EDA) em datasets de personagens de quadrinhos
+- Identificar padrÃµes e tendÃªncias nos universos DC e Marvel
+- Aplicar tÃ©cnicas de limpeza e preparaÃ§Ã£o de dados
+- Criar visualizaÃ§Ãµes informativas e insights relevantes
 - Praticar habilidades de Data Science com Python
 
 ##  Estrutura do Projeto
 
-\\\
+```
 Final_Project_Comics/
 
  data/
     dc-wikia-data.csv      # Dataset de personagens da DC Comics
     marvel-wikia-data.csv  # Dataset de personagens da Marvel Comics
 
- final_project_comics.ipynb  # Notebook principal com análise
+ final_project_comics.ipynb  # Notebook principal com anÃ¡lise
  README.md                   # Este arquivo
-\\\
+```
 
 ##  Tecnologias Utilizadas
 
-- **Python 3.x** - Linguagem de programação principal
-- **Pandas** - Manipulação e análise de dados
-- **NumPy** - Computação numérica
-- **Matplotlib** - Visualização de dados
-- **Seaborn** - Visualizações estatísticas
+- **Python 3.x** - Linguagem de programaÃ§Ã£o principal
+- **Pandas** - ManipulaÃ§Ã£o e anÃ¡lise de dados
+- **NumPy** - ComputaÃ§Ã£o numÃ©rica
+- **Matplotlib** - VisualizaÃ§Ã£o de dados
+- **Seaborn** - VisualizaÃ§Ãµes estatÃ­sticas
 - **Jupyter Notebook** - Ambiente de desenvolvimento interativo
 
 ##  Dataset
 
-Os datasets utilizados contêm informações sobre milhares de personagens:
+Os datasets utilizados contÃªm informaÃ§Ãµes sobre milhares de personagens:
 
 - **DC Comics Wikia Data**: Personagens do universo DC
 - **Marvel Comics Wikia Data**: Personagens do universo Marvel
 
 ### Atributos Principais:
-- \
-ame\: Nome do personagem
-- \id\: Identificador único
-- \lign\: Alinhamento (Good, Bad, Neutral)
-- \eye\: Cor dos olhos
-- \hair\: Cor do cabelo
-- \sex\: Gênero
-- \gsm\: Identidade de gênero e orientação sexual
-- \live\: Status (vivo/morto)
-- \ppearances\: Número de aparições
-- \irst_appearance\: Data da primeira aparição
-- \year\: Ano da primeira aparição
+- `name`: Nome do personagem
+- `id`: Identificador Ãºnico
+- `align`: Alinhamento (Bom, Mau, Neutro)
+- `eye`: Cor dos olhos
+- `hair`: Cor do cabelo
+- `sex`: GÃªnero
+- `gsm`: Identidade de gÃªnero e orientaÃ§Ã£o sexual
+- `alive`: Status (vivo/morto)
+- `appearances`: NÃºmero de apariÃ§Ãµes
+- `first_appearance`: Data da primeira apariÃ§Ã£o
+- `year`: Ano da primeira apariÃ§Ã£o
 
-### Feature Selection
+### SeleÃ§Ã£o de Features
 
-Although \page_id\ appears as a numeric column, it was excluded from the analysis because it is only a technical identifier and does not carry any meaningful information about the characters.  
-Keeping it would introduce noise and misleading correlations.
+Embora `page_id` apareÃ§a como uma coluna numÃ©rica, foi excluÃ­do da anÃ¡lise porque Ã© apenas um identificador tÃ©cnico e nÃ£o carrega nenhuma informaÃ§Ã£o significativa sobre os personagens.  
+MantÃª-lo introduziria ruÃ­do e correlaÃ§Ãµes enganosas.
 
 ##  Como Executar
 
-1. **Clone o repositório:**
-\\\ash
+1. **Clone o repositÃ³rio:**
+```bash
 git clone https://github.com/Gian-UC/Final_Project_Comics.git
 cd Final_Project_Comics
-\\\
+```
 
-2. **Instale as dependências:**
-\\\ash
+2. **Instale as dependÃªncias:**
+```bash
 pip install pandas numpy matplotlib seaborn jupyter
-\\\
+```
 
 3. **Abra o Jupyter Notebook:**
-\\\ash
+```bash
 jupyter notebook final_project_comics.ipynb
-\\\
+```
 
-4. **Execute as células do notebook sequencialmente**
+4. **Execute as cÃ©lulas do notebook sequencialmente**
 
 ##  Principais Insights
 
-Através da análise dos dados, foram descobertos diversos insights interessantes:
+AtravÃ©s da anÃ¡lise dos dados, foram descobertos diversos insights interessantes:
 
-- Distribuição de personagens entre DC e Marvel
-- Padrões de representação de gênero ao longo das décadas
-- Características mais comuns entre heróis e vilões
-- Evolução temporal das publicações
-- Correlações entre atributos dos personagens
+- DistribuiÃ§Ã£o de personagens entre DC e Marvel
+- PadrÃµes de representaÃ§Ã£o de gÃªnero ao longo das dÃ©cadas
+- CaracterÃ­sticas mais comuns entre herÃ³is e vilÃµes
+- EvoluÃ§Ã£o temporal das publicaÃ§Ãµes
+- CorrelaÃ§Ãµes entre atributos dos personagens
 
 ##  Aprendizados
 
 Este projeto foi desenvolvido como parte do aprendizado em:
-- Análise Exploratória de Dados (EDA)
-- Manipulação de dados com Pandas
-- Visualização de dados
-- Limpeza e preparação de datasets
+- AnÃ¡lise ExploratÃ³ria de Dados (EDA)
+- ManipulaÃ§Ã£o de dados com Pandas
+- VisualizaÃ§Ã£o de dados
+- Limpeza e preparaÃ§Ã£o de datasets
 - Storytelling com dados
 
 ##  Autor
@@ -118,9 +117,9 @@ Este projeto foi desenvolvido como parte do aprendizado em:
 - GitHub: [@Gian-UC](https://github.com/Gian-UC)
 - LinkedIn: [Giancarlo Salomone](https://www.linkedin.com/in/giancarlo-salomone-61620313a/)
 
-##  Licença
+##  LicenÃ§a
 
-Este projeto é de código aberto e está disponível para fins educacionais.
+Este projeto Ã© de cÃ³digo aberto e estÃ¡ disponÃ­vel para fins educacionais.
 
 ##  Agradecimentos
 
@@ -130,4 +129,4 @@ Este projeto é de código aberto e está disponível para fins educacionais.
 
 ---
 
- Se este projeto foi útil para você, considere dar uma estrela!
+ Se este projeto foi Ãºtil para vocÃª, considere dar uma estrela!
