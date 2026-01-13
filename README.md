@@ -126,7 +126,3 @@ Este projeto é de código aberto e está disponível para fins educacionais.
 - Dados obtidos do [FiveThirtyEight](https://github.com/fivethirtyeight/data/tree/master/comic-characters)
 - DC Comics Wikia
 - Marvel Comics Wikia
-
----
-
- Se este projeto foi útil para você, considere dar uma estrela!
